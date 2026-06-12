@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────────────────────────────────
+# DEV / COST-SAVER profile  (default — used by `tb run`, `tb case`, etc.)
+# ─────────────────────────────────────────────────────────────────────────
+# All agents use AI/ML API (aimlapi) or Featherless, so only AIMLAPI_API_KEY
+# and FEATHERLESS_API_KEY are required — no Anthropic or OpenAI billing.
+#
+#   coordinator  -> gpt-4.1              (AI/ML API — flagship OpenAI)
+#   pathologist  -> gpt-4.1              (AI/ML API — flagship OpenAI)
+#   surgeon      -> claude-sonnet-4-5    (AI/ML API — strong Claude, off Codex)
+#   radiologist  -> qwen3-32b            (AI/ML API — fast, cheap reads)
+#   oncologist   -> qwen3-32b            (AI/ML API — fast, cheap reads)
+#   safety       -> Qwen/Qwen2.5-72B-Instruct  (Featherless — independent gate)
+#
+# For the FINAL DEMO, run with the Opus profile instead:
+#     tb --config tumorboard.demo.yaml run
+#     tb --config tumorboard.demo.yaml case cases/case_001_nsclc.json
+# ─────────────────────────────────────────────────────────────────────────
+
+band:
+  rest_url: "https://app.band.ai"
+  ws_url: "wss://app.band.ai/api/v1/socket/websocket"
+
+providers:
+  aimlapi:
+    base_url: "https://api.aimlapi.com/v1"
+    api_key_env: "AIMLAPI_API_KEY"
+  featherless:
+    base_url: "https://api.featherless.ai/v1"
+    api_key_env: "FEATHERLESS_API_KEY"
+
+models:
+  overrides: {}
+    # All agents now use free providers (aimlapi / featherless).
+    # No model overrides needed.

@@ -1,0 +1,16 @@
+# Secrets / generated credentials
+.env
+.agent_ids.txt
+.tumorboard_room
+
+# Outputs
+board_note*.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
