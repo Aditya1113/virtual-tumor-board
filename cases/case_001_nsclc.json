@@ -1,0 +1,18 @@
+{
+  "case_id": "TB-2024-001",
+  "title": "Stage III NSCLC, right upper lobe",
+  "demographics": "68F",
+  "presentation": "3 months of cough and 6 kg weight loss. Former smoker (30 pack-years). Referred after an abnormal chest CT.",
+  "primary_site": "Lung (right upper lobe)",
+  "imaging": "Contrast CT chest: 4.2 cm spiculated RUL mass abutting the mediastinal pleura. Enlarged ipsilateral hilar (11R, 1.6 cm) and subcarinal (7, 1.8 cm) nodes. No contralateral nodal or distant disease on CT. PET-CT not yet performed. No brain imaging on file.",
+  "pathology": "CT-guided core biopsy: invasive adenocarcinoma, TTF-1 positive. PD-L1 tumor proportion score 15%. EGFR/ALK/ROS1/KRAS molecular panel SENT BUT RESULT PENDING.",
+  "labs": "Hb 11.8, creatinine 0.9, LFTs within normal limits.",
+  "comorbidities": ["COPD (moderate)", "Hypertension"],
+  "performance_status": "ECOG 1",
+  "prior_treatment": "None.",
+  "specific_questions": [
+    "Is this resectable, or should treatment be non-surgical?",
+    "What is the recommended first-line systemic approach?",
+    "What staging work-up is still required before committing to a plan?"
+  ]
+}
