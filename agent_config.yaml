@@ -1,0 +1,22 @@
+agents:
+  coordinator:
+    agent_id: d0ad8d99-8948-4c7c-9595-2de797c6d733
+    api_key: band_a_1781672770_azSMS8OCrL35axO3eS_b_MBxiOZpuyCa
+  oncologist:
+    agent_id: 436f5a37-0173-4e18-b377-4de3d4040f65
+    api_key: band_a_1781672771_9E9_UC_Uo5p4-0Hg25XUolnSsFKlecWB
+  pathologist:
+    agent_id: 340fc281-aaf1-45c5-9707-809d969e8187
+    api_key: band_a_1781672771_RlecG44mIY3zZs0TMuy5AOEhJOs6y0qH
+  radiologist:
+    agent_id: 708b1fa0-ae5e-4b86-b20d-2caadcefecdb
+    api_key: band_a_1781672770_yQDktJnoe9B8a0WC94teMNzh94cvHi0T
+  referrer:
+    agent_id: 6e0731c1-6a74-43c9-9774-e898e9e13542
+    api_key: band_a_1781845704_vrn4W7uzWb63HszJR8SICvnJL2l9tW8U
+  safety:
+    agent_id: 5838599d-7237-4e43-bfb1-db775e8cb76b
+    api_key: band_a_1781672771_lr5zQERQPf6BhP5bsXODjXWSxaMzGFQp
+  surgeon:
+    agent_id: 393d0465-d0d0-4ad1-978d-18bc9fbf5348
+    api_key: band_a_1781672771_HaDf3Xy8_qBCwdF_d7LeB8EU9W7PpKxQ
