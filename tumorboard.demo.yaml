@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────────────────────────────────
+# FINAL DEMO profile  (full quality — runs on AI/ML API + Featherless)
+# ─────────────────────────────────────────────────────────────────────────
+# No overrides -> roster defaults apply:
+#   coordinator  -> gpt-4.1                     (AI/ML API — flagship OpenAI)
+#   pathologist  -> gpt-4.1                     (AI/ML API — flagship OpenAI)
+#   surgeon      -> claude-sonnet-4-5            (AI/ML API — strong Claude)
+#   radiologist  -> qwen3-32b                   (AI/ML API — fast reads)
+#   oncologist   -> qwen3-32b                   (AI/ML API — fast reads)
+#   safety       -> Qwen/Qwen2.5-72B-Instruct   (Featherless — independent gate)
+#
+# Run with:
+#     tb --config tumorboard.demo.yaml run
+#     tb --config tumorboard.demo.yaml case cases/case_001_nsclc.json
+# ─────────────────────────────────────────────────────────────────────────
+
+band:
+  rest_url: "https://app.band.ai"
+  ws_url: "wss://app.band.ai/api/v1/socket/websocket"
+
+providers:
+  aimlapi:
+    base_url: "https://api.aimlapi.com/v1"
+    api_key_env: "AIMLAPI_API_KEY"
+  featherless:
+    base_url: "https://api.featherless.ai/v1"
+    api_key_env: "FEATHERLESS_API_KEY"
+
+models:
+  overrides: {}

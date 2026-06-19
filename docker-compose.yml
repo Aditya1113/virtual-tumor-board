@@ -1,0 +1,36 @@
+# One container per board member. Each runs the SAME image with a different
+# AGENT_KEY, connects to Band with its own credentials, and collaborates in the
+# shared room. This is the "each agent on its own runtime" deployment Band is
+# built for — here they could each be a different framework/model/host.
+#
+#   1. tb register          # once, to create agents + write agent_config.yaml
+#   2. docker compose up     # bring the whole board online
+#   3. tb case cases/case_001_nsclc.json   # present a case (from the host)
+#   4. tb export -o board_note.md          # render the audit trail
+
+x-agent: &agent
+  build:
+    context: .
+    dockerfile: docker/Dockerfile
+  env_file: .env
+  restart: unless-stopped
+
+services:
+  coordinator:
+    <<: *agent
+    environment: { AGENT_KEY: coordinator }
+  radiologist:
+    <<: *agent
+    environment: { AGENT_KEY: radiologist }
+  pathologist:
+    <<: *agent
+    environment: { AGENT_KEY: pathologist }
+  oncologist:
+    <<: *agent
+    environment: { AGENT_KEY: oncologist }
+  surgeon:
+    <<: *agent
+    environment: { AGENT_KEY: surgeon }
+  safety:
+    <<: *agent
+    environment: { AGENT_KEY: safety }
