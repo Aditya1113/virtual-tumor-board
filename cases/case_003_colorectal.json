@@ -1,0 +1,19 @@
+{
+  "case_id": "TB-2024-003",
+  "title": "Obstructing sigmoid colon adenocarcinoma with synchronous liver metastases",
+  "demographics": "61M",
+  "presentation": "4-month history of worsening constipation, rectal bleeding, and 8 kg unintentional weight loss. Presented to ED with near-complete bowel obstruction. Colonoscopy revealed near-obstructing sigmoid mass; biopsied.",
+  "primary_site": "Colon (sigmoid)",
+  "imaging": "CT abdomen/pelvis with contrast: near-obstructing sigmoid mass (~5 cm) with pericolonic fat stranding and at least 3 enlarged regional mesenteric nodes (largest 2.1 cm). Two hypodense liver lesions in segments VI (2.8 cm) and VII (1.5 cm), suspicious for metastases. No ascites. No pulmonary nodules on CT chest. CEA elevated at 48 ng/mL.",
+  "pathology": "Colonoscopic biopsy: moderately differentiated adenocarcinoma. Immunohistochemistry: MLH1/MSH2/MSH6/PMS2 intact (mismatch repair proficient / microsatellite stable). RAS/BRAF molecular panel SENT, results pending. No tissue from liver lesions yet.",
+  "labs": "Hb 9.8 (iron deficiency pattern), WBC 11.2, platelets 380, creatinine 1.0, albumin 3.2, bilirubin 0.8, ALT/AST mildly elevated (52/48), CEA 48 ng/mL.",
+  "comorbidities": ["Type 2 diabetes (insulin-dependent)", "Obesity (BMI 34)", "Prior appendectomy"],
+  "performance_status": "ECOG 1",
+  "prior_treatment": "None.",
+  "specific_questions": [
+    "Should the bowel obstruction be managed surgically first, or can systemic therapy be started?",
+    "Are the liver lesions resectable, and should they be biopsied?",
+    "What is the optimal sequencing: primary tumor first, liver metastases first, or systemic therapy first?",
+    "Does MSS/pMMR status affect immunotherapy eligibility?"
+  ]
+}

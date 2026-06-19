@@ -1,0 +1,19 @@
+{
+  "case_id": "TB-2024-004",
+  "title": "Borderline resectable pancreatic head adenocarcinoma",
+  "demographics": "72M",
+  "presentation": "3 weeks of painless jaundice, dark urine, and pale stools. 5 kg weight loss over 2 months. New-onset diabetes diagnosed 4 months ago. Referred after CT showed pancreatic head mass.",
+  "primary_site": "Pancreas (head)",
+  "imaging": "CT pancreas protocol: 3.2 cm hypodense mass in the pancreatic head with bile duct and pancreatic duct dilatation (double duct sign). Tumor abuts the superior mesenteric vein (SMV) with <180° contact, no occlusion. Superior mesenteric artery (SMA) clear. No hepatic arterial involvement. Two borderline-enlarged peripancreatic nodes (1.0 cm and 0.9 cm). No liver metastases. No ascites. CA 19-9 elevated at 420 U/mL. MRI liver: no metastatic lesions. EUS-FNA performed.",
+  "pathology": "EUS-FNA: pancreatic ductal adenocarcinoma, moderately differentiated. KRAS G12D mutation detected. BRCA1/2 germline testing SENT, results pending. No tissue for PD-L1 or MSI testing yet.",
+  "labs": "Hb 12.1, WBC 7.5, platelets 310, total bilirubin 8.2 (direct 6.8), ALT 185, AST 142, ALP 520, albumin 3.4, creatinine 1.1, HbA1c 7.8%, CA 19-9 420 U/mL.",
+  "comorbidities": ["New-onset diabetes mellitus", "Mild chronic kidney disease (eGFR 58)", "Atrial fibrillation (rate-controlled on metoprolol)"],
+  "performance_status": "ECOG 1",
+  "prior_treatment": "Biliary stent placed 5 days ago for decompression.",
+  "specific_questions": [
+    "Is this borderline resectable or locally advanced, and is upfront surgery appropriate?",
+    "Should neoadjuvant therapy be given, and if so what regimen?",
+    "Does KRAS G12D status or pending BRCA result influence therapy choice?",
+    "Is biliary decompression adequate, or is further intervention needed before systemic therapy?"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "TB-2024-002",
+  "title": "Locally advanced triple-negative breast cancer",
+  "demographics": "45F",
+  "presentation": "Self-detected left breast lump 6 weeks ago, rapidly enlarging. No nipple discharge. No family history of BRCA. Referred after core biopsy confirmed malignancy.",
+  "primary_site": "Breast (left, upper outer quadrant)",
+  "imaging": "Bilateral mammogram + ultrasound: 3.8 cm irregular hypoechoic mass at 10 o'clock, left breast, 5 cm from nipple. Two suspicious ipsilateral axillary nodes (1.4 cm and 1.1 cm, cortical thickening). No skin involvement. MRI breast: mass enhances avidly, no chest wall invasion, no contralateral lesion. CT chest/abdomen/pelvis: no distant metastatic disease. Bone scan not yet performed.",
+  "pathology": "Core biopsy: invasive ductal carcinoma, grade 3 (Nottingham score 9). ER negative, PR negative, HER2 negative (IHC 0). Ki-67 75%. No lymphovascular invasion on core. BRCA germline testing SENT, results pending.",
+  "labs": "Hb 13.2, WBC 6.8, platelets 245, creatinine 0.7, LFTs normal, CA 15-3 within normal limits.",
+  "comorbidities": ["Asthma (mild, well-controlled)"],
+  "performance_status": "ECOG 0",
+  "prior_treatment": "None.",
+  "specific_questions": [
+    "Is neoadjuvant chemotherapy indicated, and if so what regimen?",
+    "Should immunotherapy (pembrolizumab) be added to neoadjuvant treatment?",
+    "What is the surgical plan — breast-conserving surgery or mastectomy?",
+    "Is BRCA status relevant to systemic therapy sequencing?"
+  ]
+}
